@@ -5,6 +5,8 @@ _En uppräkning över features i Victoria3 som kan vara relevanta._
   - Finns det utrymme för enskilda historiska personer?
 - Events
   - Har Victoria3 events, antingen scriptade/specifika eller slumpade?
+- Nationella fokusområden/Missions
+  - Har Victoria3 någonting som kan styra landets utveckling i en viss riktning?
 
 ## Bekräftade features
 - [Pops](https://www.victoria3game.com/en/news/dev-diary-1-pops)
