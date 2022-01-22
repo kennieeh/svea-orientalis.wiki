@@ -5,3 +5,6 @@
 
 ### Svekomaner
 [Axel Olof Freudenthal](https://sv.wikipedia.org/wiki/Axel_Olof_Freudenthal)
+
+### Fennomaner
+[Johan Vilhelm Snellman](https://sv.wikipedia.org/wiki/Johan_Vilhelm_Snellman)
