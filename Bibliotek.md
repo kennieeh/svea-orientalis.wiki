@@ -12,4 +12,5 @@
 ## Byråkrati
 
 [Ministerstatssekreterare](https://sv.wikipedia.org/wiki/Ministerstatssekreterare)
+
 [Generalguvernör över Finland](https://sv.wikipedia.org/wiki/Generalguvern%C3%B6r_%C3%B6ver_Finland)
