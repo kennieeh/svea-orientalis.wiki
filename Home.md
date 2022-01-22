@@ -7,5 +7,6 @@ Welcome to the svea-orientalis wiki!
 
 - [x] Lära sig att en TODO-list heter "task list"
 - [ ] Why not work?
+- [x] Det var <p>-taggar runt av någon anledning?
 
 </details>
