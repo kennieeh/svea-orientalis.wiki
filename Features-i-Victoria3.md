@@ -15,4 +15,6 @@ _En uppräkning över features i Victoria3 som kan vara relevanta._
 - [Institutioner](https://www.victoria3game.com/en/news/dev-diary-8-institutions)
   - Är det möjligt för Finlandssvensken att skapa maktcentra/institutioner som influerar politiska intressen? (se även: Kulturfonden).
 - [Migration](https://www.victoria3game.com/en/news/dev-diary-17-migration)
-  - Den nordiska emigrationen till USA
+  - Den nordiska emigrationen till USA. Den finlandssvenska emigrationen till Sverige, ifall livet känns surt under fennomanerna?
+- [States](https://www.victoria3game.com/en/news/dev-diary-16-states)
+  - Brukar gå att modifiera (men kan vara svårt), beroende på hur finfördelat Finland är (eller om det bara är t.ex. två-tre stater - vi har inte sett kartan över Norden ännu).
