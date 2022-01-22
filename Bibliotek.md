@@ -16,8 +16,9 @@
 [Generalguvernör över Finland](https://sv.wikipedia.org/wiki/Generalguvern%C3%B6r_%C3%B6ver_Finland)
 
 ## Heraldik och bildspråk
-
+- [Föreslagen flagga före år 1863](https://en.wikipedia.org/wiki/File:Zacharias_Topelius%27_Proposal_(pre-1863).svg)
 - [Inofficiell flagga för Finland 1848-1863](https://en.wikipedia.org/wiki/Flag_of_Finland#/media/File:Unofficial_Civil_Flag_of_Finland_1848.jpg)
+- [Inofficiell flagga för Finland från 1860-talet framåt](https://en.wikipedia.org/wiki/File:Flag_of_Finland_1918_(state).svg)
 
 ## [Den Kungliga Akademien i Åbo](https://sv.wikipedia.org/wiki/Kungliga_Akademien_i_%C3%85bo)
 - Listan över rektorer ger vid handen en lista med förnamn och efternamn som kanske kunde slumpas?
