@@ -23,4 +23,4 @@
 - [Finlands vapen under svenska tiden](https://en.wikipedia.org/wiki/File:Coat_of_arms_of_Finland_1660.png)
 
 ## [Den Kungliga Akademien i Åbo](https://sv.wikipedia.org/wiki/Kungliga_Akademien_i_%C3%85bo)
-- Listan över rektorer ger vid handen en lista med [förnamn](resources/fornamn_man.txt) och [efternamn](resources/efternamn.txt) som kanske kunde slumpas?
+- Listan över rektorer ger vid handen en lista med [förnamn](.https://github.com/kennieeh/svea-orientalis/blob/main/resources/fornamn_man.txt) och [efternamn](https://github.com/kennieeh/svea-orientalis/blob/main/resources/efternamn.txt) som kanske kunde slumpas?
