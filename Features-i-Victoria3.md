@@ -12,3 +12,5 @@ _En uppräkning över features i Victoria3 som kan vara relevanta._
 - [Political movements](https://www.victoria3game.com/en/news/dev-diary-14-political-movements)
   - Politiska rörelser (svekomaner & fennomaner?)
   - Se även [Interest groups](https://www.victoria3game.com/en/news/dev-diary-6-interest-groups)
+- [Institutioner](https://www.victoria3game.com/en/news/dev-diary-8-institutions)
+  - Är det möjligt för Finlandssvensken att skapa maktcentra/institutioner som influerar politiska intressen? (se även: Kulturfonden).
