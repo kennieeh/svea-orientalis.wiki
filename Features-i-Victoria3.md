@@ -11,3 +11,4 @@ _En uppräkning över features i Victoria3 som kan vara relevanta._
   - Befolkningsgrupper kan simuleras. Så äfven Finlandssvensken.
 - [Political movements](https://www.victoria3game.com/en/news/dev-diary-14-political-movements)
   - Politiska rörelser (svekomaner & fennomaner?)
+  - Se även [Interest groups](https://www.victoria3game.com/en/news/dev-diary-6-interest-groups)
