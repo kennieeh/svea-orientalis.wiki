@@ -8,3 +8,7 @@
 
 ### Fennomaner
 [Johan Vilhelm Snellman](https://sv.wikipedia.org/wiki/Johan_Vilhelm_Snellman)
+
+## Byråkrati
+
+[Ministerstatssekreterare](https://sv.wikipedia.org/wiki/Ministerstatssekreterare)
