@@ -24,3 +24,21 @@
 
 ## [Den Kungliga Akademien i Åbo](https://sv.wikipedia.org/wiki/Kungliga_Akademien_i_%C3%85bo)
 - Listan över rektorer ger vid handen en lista med [förnamn](https://github.com/kennieeh/svea-orientalis/blob/main/resources/fornamn_man.txt) och [efternamn](https://github.com/kennieeh/svea-orientalis/blob/main/resources/efternamn.txt) som kanske kunde slumpas?
+
+# Finlandssvenskar
+
+## Befolkningsmängd
+
+> Befolkningsstatistiken har sitt ursprung i det svenska Tabellverket från år 1749. Inledningsvis antecknades dock inte invånarnas språk. **År 1880 företogs den första landsomfattande sammanställningen av befolkningen med språklig uppdelning.** Enligt dessa uppgifter, som baserade sig på församlingsstatistik, uppgick antalet svenskspråkiga personer till 294 000, eller 14,3 % av Finlands befolkning (tabell 1). Antalet växte kraftigt under 1800-talets två sista decennier och var nästan 350 000 vid sekelskiftet. De officiella uppgifterna från åren 1880, 1890 och 1900 är dock något missvisande, eftersom de inkluderar den emigrerade befolkningen, och emigrationen till Amerika var stor under denna tid. En mer realistisk siffra för det verkliga befolkningstalet vid sekelskiftet torde vara omkring 332 000 svenskspråkiga personer. Fram till år 1940, då antalet uppgick till 354 000, uppvisade den svenskspråkiga befolkningen en kontinuerlig uppgång.
+
+| År  | Antal |  % |
+| ------------- | ------------- | ------------- |
+| 1880  | 294900  | 14,3 |
+| 1890  | 322600  | 13,6 |
+| 1900  | 349700  | 12,9 |
+| 1910  | 339000  | 11,6 |
+| 1920  | 341000  | 11,0 |
+| 1930  | 349200  | 10,1 |
+| 1940  | 354000  | 9,6 |
+
+Källa: [Finlandssvenskarna 2021 - en statistisk rapport](https://folktinget.fi/Site/Data/1597/Files/Finlandssvenskarna%202021_statistisk%20rapport_Folktinget_KLAR.pdf)
