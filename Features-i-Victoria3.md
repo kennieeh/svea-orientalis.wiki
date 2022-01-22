@@ -14,3 +14,5 @@ _En uppräkning över features i Victoria3 som kan vara relevanta._
   - Se även [Interest groups](https://www.victoria3game.com/en/news/dev-diary-6-interest-groups)
 - [Institutioner](https://www.victoria3game.com/en/news/dev-diary-8-institutions)
   - Är det möjligt för Finlandssvensken att skapa maktcentra/institutioner som influerar politiska intressen? (se även: Kulturfonden).
+- [Immigration](https://www.victoria3game.com/en/news/dev-diary-17-migration)
+  - Den nordiska emigrationen till USA
