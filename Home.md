@@ -4,7 +4,6 @@ Welcome to the svea-orientalis wiki!
 
 - [ ] Thing to do
 - [ ] Another thing to do
-- [ ] Hitta lista på kvinnonamn (med stafning) för perioden.
 
 <details><summary>Avklarade ting</summary>
 
@@ -12,5 +11,6 @@ Welcome to the svea-orientalis wiki!
 - [x] Det var \<p\>-taggar runt av någon anledning?
 - [x] Lära sig collapsible sections...
 - [x] [Befolkningsdata i Finland 1836. hur många finlandssvenskar?](https://github.com/kennieeh/svea-orientalis/wiki/Bibliotek#befolkningsm%C3%A4ngd)
+- [x] Hitta lista på kvinnonamn (med stafning) för perioden. (stafningen uteblev)
 
 </details>
