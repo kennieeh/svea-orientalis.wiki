@@ -45,3 +45,14 @@ Källa: [Finlandssvenskarna 2021 - en statistisk rapport](https://folktinget.fi/
 
 # Sverige
 [Sveriges historia 1809–1866](https://sv.wikipedia.org/wiki/Sveriges_historia_1809%E2%80%931866)
+
+Vilken var Sveriges inställning till den östra rikshalvan och Ryssland?
+
+## Svenska kungar under 1800-talet
+
+- [Karl XIV Johan (1818-1844)](https://sv.wikipedia.org/wiki/Karl_XIV_Johan)
+- [Oscar I (1844-1859)](https://sv.wikipedia.org/wiki/Oscar_I)
+- [Karl XV (1859-1872)](https://sv.wikipedia.org/wiki/Karl_XV)
+
+
+[Skandinavism](https://sv.wikipedia.org/wiki/Skandinavism)
