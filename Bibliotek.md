@@ -42,3 +42,6 @@
 | 1940  | 354000  | 9,6 |
 
 Källa: [Finlandssvenskarna 2021 - en statistisk rapport](https://folktinget.fi/Site/Data/1597/Files/Finlandssvenskarna%202021_statistisk%20rapport_Folktinget_KLAR.pdf)
+
+# Sverige
+[Sveriges historia 1809–1866](https://sv.wikipedia.org/wiki/Sveriges_historia_1809%E2%80%931866)
