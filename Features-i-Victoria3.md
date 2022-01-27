@@ -7,6 +7,8 @@ _En uppräkning över features i Victoria3 som kan vara relevanta._
   - Har Victoria3 events, antingen scriptade/specifika eller slumpade?
 - Nationella fokusområden/Missions
   - Har Victoria3 någonting som kan styra landets utveckling i en viss riktning?
+- Intressen, strategiska
+  - Attribut som styr hur ett land ev. förhåller sig till en viss region?
 
 ## Bekräftade features
 - [Pops](https://www.victoria3game.com/en/news/dev-diary-1-pops)
