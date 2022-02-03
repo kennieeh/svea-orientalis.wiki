@@ -7,8 +7,6 @@ _En uppräkning över features i Victoria3 som kan vara relevanta._
   - Har Victoria3 events, antingen scriptade/specifika eller slumpade?
 - Nationella fokusområden/Missions
   - Har Victoria3 någonting som kan styra landets utveckling i en viss riktning?
-- Intressen, strategiska
-  - Attribut som styr hur ett land ev. förhåller sig till en viss region?
 
 ## Bekräftade features
 - [Pops](https://www.victoria3game.com/en/news/dev-diary-1-pops)
@@ -22,3 +20,5 @@ _En uppräkning över features i Victoria3 som kan vara relevanta._
   - Den nordiska emigrationen till USA. Den finlandssvenska emigrationen till Sverige, ifall livet känns surt under fennomanerna?
 - [States](https://www.victoria3game.com/en/news/dev-diary-16-states)
   - Brukar gå att modifiera (men kan vara svårt), beroende på hur finfördelat Finland är (eller om det bara är t.ex. två-tre stater - vi har inte sett kartan över Norden ännu).
+- [Intressen, strategiska](https://forum.paradoxplaza.com/forum/developer-diary/victoria-3-dev-diary-19-relations-and-infamy.1494496/)
+  - Attribut som styr hur ett land ev. förhåller sig till en viss region?
