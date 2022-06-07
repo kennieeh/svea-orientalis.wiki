@@ -4,6 +4,10 @@ Welcome to the svea-orientalis wiki!
 
 - [ ] Thing to do
 - [ ] Another thing to do
+- [ ] Skapa en "project page"
+- [ ] Specca vad modden ska göra / Definiera vad som krävs för första release
+- [ ] Dela upp alla uppgifter i hanterbara bitar
+- [ ] Övriga features som kan läggas till senare
 
 <details><summary>Avklarade ting</summary>
 
