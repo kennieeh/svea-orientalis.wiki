@@ -34,9 +34,10 @@ För att kunna ha en första release krävs:
 - [ ] Ev1: (triggas av SWE:Ev1) - Sverige blandar sig i det nationalistiska uppvaknandet - välj hur FIN känner (positivt: återförening - ersätt JE1 med JE2?; negativt: självständighet/lojalitet till RUS?)
 - [ ] Ev2: (triggas om Ev1 positivt) (kan återkomma?) Sverige stöder, boost till "nationalism" (definiera)
 - [ ] Ev3: (triggas av SWE:Ev2 - krig eller av spelaren (hur? och ska ett SWE:Ev triggas i sin tur?)) Krig med Ryssland för att återförenas med Sverige. Specialparametrar för kriterierna (hur göra för att krigets mål är återförening - skapa en JE som blir klar då kriget avslutas med självständighet, vars effekt är SWE tar över FIN?)
-- [ ] Ev4: (om självständighet uppnåts på egen väg - triggas av SWE:Ev3) Sverige vill på diplomatisk väg återförenas, nu då självständighet uppnåtts och det är fred.
-- [ ] Ev5: (flavor) Kalevala
-- [ ] Ev6: (flavor) Svenskt hjälteepos
+- [ ] Ev4: (triggas om FIN:JE2 är aktivt och avklarat) Återföreningskriget är över, nu ska det återförenas!
+- [ ] Ev5: (om självständighet uppnåts på egen väg - triggas av SWE:Ev3) Sverige vill på diplomatisk väg återförenas, nu då självständighet uppnåtts och det är fred.
+- [ ] Ev6: (flavor) Kalevala
+- [ ] Ev7: (flavor) Svenskt hjälteepos
 </details>
 
 <details><summary>Avklarade ting</summary>
