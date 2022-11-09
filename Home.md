@@ -1,13 +1,42 @@
 Welcome to the svea-orientalis wiki!
 
-# Ting att göra
+# Minimum Viable Product
 
-- [ ] Thing to do
-- [ ] Another thing to do
-- [ ] Skapa en "project page"
-- [ ] Specca vad modden ska göra / Definiera vad som krävs för första release
-- [ ] Dela upp alla uppgifter i hanterbara bitar
-- [ ] Övriga features som kan läggas till senare
+För att kunna ha en första release krävs:
+- [ ] Ett sätt att trigga återföreningen (Sverige)
+- [ ] Ett sätt att trigga återföreningen (Finland)
+- [ ] Partier i Finland som faktioner (svekomaner, fennomaner)?
+- [ ] Någon sorts flavor-events för Finland
+- [ ] Flavor-events för Sverige?
+
+
+<details><summary>Återföreningen, komponenter</summary>
+## Sverige:
+
+### Journal Entries
+- [ ] JE1: Uppvigla till Finlands självständighet
+- [ ] JE2: Få Finland att återförenas
+
+### Events
+- [ ] Ev1: (triggas av att spelaren uppnår X relation med Finland) spä på finländska nationalismen?
+- [ ] Ev2: (triggas av att förhållandena för finländsk självständighet är optimala (definiera)) - trigga ett krig mot Ryssland, antingen med målet att återförena (dvs erövra Finland - slåss man mot Finland då?) eller ett självständighetskrig, alternativt hålla sig utanför?
+- [ ] Ev3: (triggas av JE1 uppnås + förhållande till FIN) försök övertala FIN på diplomatisk väg att återförenas? - Triggar FIN:Ev4
+- [ ] Ev4: (triggas av JE2, dvs FIN återförenas) - ?
+
+## Finland
+
+### Journal Entries
+- [ ] JE1: Självständighet
+- [ ] JE2: Återförening (ersätter det JE1? Ska det triggas av ett event isf?)
+
+### Events
+- [ ] Ev1: (triggas av SWE:Ev1) - Sverige blandar sig i det nationalistiska uppvaknandet - välj hur FIN känner (positivt: återförening - ersätt JE1 med JE2?; negativt: självständighet/lojalitet till RUS?)
+- [ ] Ev2: (triggas om Ev1 positivt) (kan återkomma?) Sverige stöder, boost till "nationalism" (definiera)
+- [ ] Ev3: (triggas av SWE:Ev2 - krig eller av spelaren (hur? och ska ett SWE:Ev triggas i sin tur?)) Krig med Ryssland för att återförenas med Sverige. Specialparametrar för kriterierna (hur göra för att krigets mål är återförening - skapa en JE som blir klar då kriget avslutas med självständighet, vars effekt är SWE tar över FIN?)
+- [ ] Ev4: (om självständighet uppnåts på egen väg - triggas av SWE:Ev3) Sverige vill på diplomatisk väg återförenas, nu då självständighet uppnåtts och det är fred.
+- [ ] Ev5: (flavor) Kalevala
+- [ ] Ev6: (flavor) Svenskt hjälteepos
+</details>
 
 <details><summary>Avklarade ting</summary>
 
