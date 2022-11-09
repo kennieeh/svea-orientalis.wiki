@@ -11,6 +11,7 @@ För att kunna ha en första release krävs:
 
 
 <details><summary>Återföreningen, komponenter</summary>
+
 ## Sverige:
 
 ### Journal Entries
