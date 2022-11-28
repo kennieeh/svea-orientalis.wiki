@@ -16,15 +16,17 @@ För att kunna ha en första release krävs:
 
 ### Journal Entries
 - [ ] JE1 (je_so_reunion_swe_provoke): Uppvigla till Finlands självständighet
-- [ ] JE2 (je_so_reunion_swe_svecoman): Få sentimentet för återförening att växa (onPulse), svekomaner
-- [ ] JE3 (je_so_reunion_swe_fennoman): Få sentimentet för självständighet att växa (onPulse), fennomaner
-- [ ] JE4 (je_so_reunion_swe): Få Finland att återförenas
+- [ ] JE2 (je_so_reunion_swe_svecoman): Få sentimentet för återförening att växa (onPulse), svekomaner - onComplete: trigga återföreningskrig (SWE:Ev3)
+- [ ] JE3 (je_so_reunion_swe_fennoman): Få sentimentet för självständighet att växa (onPulse), fennomaner - onComplete: trigga självständighetskrig (SWE:Ev4)
+- [ ] JE4 (je_so_reunion_swe_dip): Ett självständigt Finland, kan vi övertala dem att återförenas?
+- [ ] JE5 (je_so_reunion_swe): Få Finland att återförenas
 
 ### Events
-- [ ] Ev1: (triggas av att spelaren uppnår X relation med Finland) spä på finländska nationalismen?
-- [ ] Ev2: (triggas av att förhållandena för finländsk självständighet är optimala (definiera)) - trigga ett krig mot Ryssland, antingen med målet att återförena (dvs erövra Finland - slåss man mot Finland då?) eller ett självständighetskrig, alternativt hålla sig utanför?
-- [ ] Ev3: (triggas av JE1 uppnås + förhållande till FIN) försök övertala FIN på diplomatisk väg att återförenas? - Triggar FIN:Ev4
-- [ ] Ev4: (triggas av JE2, dvs FIN återförenas) - ?
+- [ ] Ev1: (triggas av att spelaren uppnår X relation med Finland) Ska SWE stöda svekomaner eller fennomaner i FIN?
+- [ ] Ev2: (triggas av att förhållandena för finländsk återförening är optimala (definiera)) - trigga ett återföreningskrig med FIN mot RUS
+- [ ] Ev3: (triggas av att förhållandena för finländsk självständighet är optimala (definiera)) - trigga ett självständighetskrig för FIN mot RUS
+- [ ] Ev4: (triggas av JE1 uppnås + förhållande till FIN) försök övertala FIN på diplomatisk väg att återförenas? - Triggar FIN:Ev4
+- [ ] Ev5: (triggas av JE2, dvs FIN återförenas) - ?
 
 ## Finland
 
