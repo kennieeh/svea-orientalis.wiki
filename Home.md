@@ -16,7 +16,9 @@ För att kunna ha en första release krävs:
 
 ### Journal Entries
 - [ ] JE1: Uppvigla till Finlands självständighet
-- [ ] JE2: Få Finland att återförenas
+- [ ] JE2: Få sentimentet för återförening att växa (onPulse), svekomaner
+- [ ] JE3: Få sentimentet för självständighet att växa (onPulse), fennomaner
+- [ ] JE4: Få Finland att återförenas
 
 ### Events
 - [ ] Ev1: (triggas av att spelaren uppnår X relation med Finland) spä på finländska nationalismen?
