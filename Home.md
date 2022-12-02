@@ -10,9 +10,23 @@ För att kunna ha en första release krävs:
 - [ ] Flavor-events för Sverige?
 
 
-<details><summary>Återföreningen, komponenter</summary>
+Återföreningen, komponenter
 
 ## Sverige:
+
+### Journal Entries
+
+Namespace: so_je_swe_<SO_1> (all lowercase)
+
+#### Svea Orientalis, eller Vägen till Återförening
+
+- [ ] SO_1: It is Gone, but not Forgotten
+* Tanken är en första JE för att aktivera VtÅ. Ger ett event om att stöda fennomaner eller svekomaner, eller avstå.
+- [ ] SO_2: 
+* Vilken roll ska SWE spela i återföreningen?
+
+
+<details><summary>Legacy</summary>
 
 ### Journal Entries
 - [x] JE1 (je_so_reunion_swe_provoke): Uppvigla till Finlands självständighet
@@ -30,7 +44,7 @@ För att kunna ha en första release krävs:
 - [ ] Ev5: (triggas av att FIN återförenas) - ?
 - [x] Ev6: (triggas av JE2 onPulse) - återkommande för att stöda svekomanernas kamp i FIN, triggar FIN:Ev2
 - [x] Ev7: (triggas av JE3 onPulse) - återkommande för att stöda fennomanernas kamp i FIN, triggar FIN:Ev3
-
+</details>
 
 ## Finland
 
@@ -39,18 +53,27 @@ För att kunna ha en första release krävs:
 Namespace: so_je_fin_<VtF_1> (all lowercase)
 
 #### Vägen till frihet - återförening eller självständighet
-- [ ] VtF_1: Passivt eller aktivt motstånd? -> välj "stig" i praktiken. På längre sikt kanske en funktion som påverkas av en pågående debatt, snarare än ett vägval i början?
-- [ ] VtF_2a: Passivt motstånd -> undvik aktiv konflikt, fokusera på "mjuka värden"? 
-- [ ] VtF_2b: Aktivt motstånd
+- [ ] VtF_1: Resist the Czar
+* Passivt eller aktivt motstånd? -> välj "stig" i praktiken. På längre sikt kanske en funktion som påverkas av en pågående debatt, snarare än ett vägval i början?
+- [ ] VtF_2a: Passive resistance
+* Passivt motstånd -> undvik aktiv konflikt, fokusera på "mjuka värden"? 
+- [ ] VtF_2b: Active resistance
+* Aktivt motstånd. Vad?
 - [ ] VtF_3a: Knyt näven i fickan, recitera Kalevala
-- [ ] VtF_3b: Organisera jägarna, signalera åt svensken
-- [ ] VtF_4a: Destabilisera RUS
+* Passivt motstånd, fas 2. Nationalismen gror.
+- [ ] VtF_3b: We need Jaegers
+* Aktivt motstånd, fas 2.
+- [ ] VtF_4a: If the Bear is passive too...
+* Passivt motstånd, fas 3. Sprid det till Ryssland?
 - [ ] VtF_4b: Operation klappa björnen med bly
+* Aktivt motstånd, fas 3. Blir det krig nu?
 
 #### Svensk inblandning
 
 - [ ] SI_1: SWE stöder svekomaner. Triggar återkommande evenemang
+* Med ett understöd för svekomanerna växer deras ställning kontinuerligt. Det här leder till friktion (en OnYearlyPulse triggar ett av några evenemang på måfå, där spelaren kan kämpa emot eller spela med).
 - [ ] SI_2: SWE stöder fennomaner. Triggar återkommande evenemang
+* Samma som SI_1, men fennomaner.
 
 ### Events
 
@@ -96,7 +119,6 @@ Namespace: so_reunion_fin.X (X = EvX)
 - [ ] Ev73: VtF-event 4
 - [ ] Ev74: VtF-event 5
 
-</details>
 
 <details><summary>Flavor-stuff (icke-återförening)</summary>
 
