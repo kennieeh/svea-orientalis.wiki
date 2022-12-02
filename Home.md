@@ -65,11 +65,36 @@ Namespace: so_reunion_fin.X (X = EvX)
 - [ ] Ev20: Svekoman-event 1
 - [ ] Ev21: Svekoman-event 2
 - [ ] Ev22: Svekoman-event 3
+- [ ] Ev23: Svekoman-event 4
+- [ ] Ev24: Svekoman-event 4
 
 #### Triggade av SI_2 (30-39)
 - [ ] Ev30: Fennoman-event 1
 - [ ] Ev31: Fennoman-event 2
 - [ ] Ev32: Fennoman-event 3
+- [ ] Ev33: Fennoman-event 4
+- [ ] Ev34: Fennoman-event 5
+
+#### Triggade av Vägen till Frihet (40-49)
+- [ ] Ev40: VtF-event 1
+- [ ] Ev41: VtF-event 2
+- [ ] Ev42: VtF-event 3
+- [ ] Ev43: VtF-event 4
+- [ ] Ev44: VtF-event 5
+
+#### Triggade av Vägen till Frihet - passivt motstånd (50-69)
+- [ ] Ev50: VtF-event 1
+- [ ] Ev51: VtF-event 2
+- [ ] Ev52: VtF-event 3
+- [ ] Ev53: VtF-event 4
+- [ ] Ev54: VtF-event 5
+
+#### Triggade av Vägen till Frihet - aktivt motstånd (70-89)
+- [ ] Ev70: VtF-event 1
+- [ ] Ev71: VtF-event 2
+- [ ] Ev72: VtF-event 3
+- [ ] Ev73: VtF-event 4
+- [ ] Ev74: VtF-event 5
 
 </details>
 
