@@ -49,8 +49,8 @@ Namespace: so_je_fin_<VtF_1> (all lowercase)
 
 #### Svensk inblandning
 
-- [ ] SI_1: SWE stöder svekomaner. Triggar återkommande evenemang (20-29)
-- [ ] SI_2: SWE stöder fennomaner. Triggar återkommande evenemang (30-39)
+- [ ] SI_1: SWE stöder svekomaner. Triggar återkommande evenemang
+- [ ] SI_2: SWE stöder fennomaner. Triggar återkommande evenemang
 
 ### Events
 
