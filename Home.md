@@ -52,6 +52,8 @@ För att kunna ha en första release krävs:
 
 ### Events
 
+Namespace: so_reunion_fin.X (X = EvX)
+
 #### Triggade av SWE (10-19) (legacy just nu)
 - [ ] Ev10: (triggas av SWE:Ev1) - Sverige blandar sig i det nationalistiska uppvaknandet - välj hur FIN känner
 - [ ] Ev11: (triggas av SWE:Ev6 där SWE väljer att aktivare stöda svekomaner) Sverige stöder, stretar FIN emot?
