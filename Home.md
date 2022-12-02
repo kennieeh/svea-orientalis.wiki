@@ -36,7 +36,7 @@ För att kunna ha en första release krävs:
 
 ### Journal Entries
 
-Namespace: so_reunion_<VtF_1>
+Namespace: so_je_fin_<VtF_1>
 
 #### Vägen till frihet - återförening eller självständighet
 - [ ] VtF_1: Passivt eller aktivt motstånd? -> välj "stig" i praktiken. På längre sikt kanske en funktion som påverkas av en pågående debatt, snarare än ett vägval i början?
