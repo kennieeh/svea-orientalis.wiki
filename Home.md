@@ -24,7 +24,7 @@ För att kunna ha en första release krävs:
 
 ### Events
 - [x] Ev1: (triggas av att spelaren uppnår X relation med Finland) Ska SWE stöda svekomaner eller fennomaner i FIN?
-- [x] Ev2: (triggas av att förhållandena för finländsk återförening är optimala (definiera)) - trigga ett återföreningskrig med FIN mot RUS
+- [x] Ev2: (triggas av att förhållandena för finländsk återförening är optimala och att FIN valt aktiv motstånd mot RUS) - trigga ett återföreningskrig med FIN mot RUS
 - [ ] Ev3: (triggas av att förhållandena för finländsk självständighet är optimala (definiera)) - trigga ett självständighetskrig för FIN mot RUS
 - [ ] Ev4: (triggas av att FIN är självständigt utan SWE lagt sig i) försök övertala FIN på diplomatisk väg att återförenas? - Triggar FIN:Ev4
 - [ ] Ev5: (triggas av att FIN återförenas) - ?
@@ -35,16 +35,38 @@ För att kunna ha en första release krävs:
 ## Finland
 
 ### Journal Entries
-- [ ] JE1: Självständighet
-- [ ] JE2: Återförening (ersätter det JE1? Ska det triggas av ett event isf?)
+
+#### Vägen till frihet - återförening eller självständighet
+- [ ] VtF_1: Passivt eller aktivt motstånd? -> välj "stig" i praktiken. På längre sikt kanske en funktion som påverkas av en pågående debatt, snarare än ett vägval i början?
+- [ ] VtF_2a: Passivt motstånd -> undvik aktiv konflikt, fokusera på "mjuka värden"? 
+- [ ] VtF_2b: Aktivt motstånd
+- [ ] VtF_3a: Knyt näven i fickan, recitera Kalevala
+- [ ] VtF_3b: Organisera jägarna, signalera åt svensken
+- [ ] VtF_4a: Destabilisera RUS
+- [ ] VtF_4b: Operation klappa björnen med bly
+
+#### Svensk inblandning
+
+- [ ] SI_1: SWE stöder svekomaner. Triggar återkommande evenemang (20-29)
+- [ ] SI_2: SWE stöder fennomaner. Triggar återkommande evenemang (30-39)
 
 ### Events
-- [ ] Ev1: (triggas av SWE:Ev1) - Sverige blandar sig i det nationalistiska uppvaknandet - välj hur FIN känner
-- [ ] Ev2: (triggas av SWE:Ev6 där SWE väljer att aktivare stöda) Sverige stöder, stretar FIN emot?
-- [ ] Ev3: (triggas av SWE:Ev7 där SWE väljer att aktivare stöda) Sverige stöder, stretar FIN emot?
-- [ ] Ev4: (triggas av SWE:Ev2 - krig eller av spelaren (hur? och ska ett SWE:Ev triggas i sin tur?)) Krig med Ryssland för att återförenas med Sverige. Specialparametrar för kriterierna (hur göra för att krigets mål är återförening - skapa en JE som blir klar då kriget avslutas med självständighet, vars effekt är SWE tar över FIN?)
-- [ ] Ev5: (triggas om FIN:JE2 är aktivt och avklarat) Återföreningskriget är över, nu ska det återförenas!
-- [ ] Ev6: (om självständighet uppnåts på egen väg - triggas av SWE:Ev3) Sverige vill på diplomatisk väg återförenas, nu då självständighet uppnåtts och det är fred.
+
+#### Triggade av SWE (10-19) (legacy just nu)
+- [ ] Ev10: (triggas av SWE:Ev1) - Sverige blandar sig i det nationalistiska uppvaknandet - välj hur FIN känner
+- [ ] Ev11: (triggas av SWE:Ev6 där SWE väljer att aktivare stöda svekomaner) Sverige stöder, stretar FIN emot?
+- [ ] Ev12: (triggas av SWE:Ev7 där SWE väljer att aktivare stöda fennomaner) Sverige stöder, stretar FIN emot?
+
+#### Triggade av SI_1 (20-29)
+- [ ] Ev20: Svekoman-event 1
+- [ ] Ev21: Svekoman-event 2
+- [ ] Ev22: Svekoman-event 3
+
+#### Triggade av SI_2 (30-39)
+- [ ] Ev30: Fennoman-event 1
+- [ ] Ev31: Fennoman-event 2
+- [ ] Ev32: Fennoman-event 3
+
 </details>
 
 <details><summary>Flavor-stuff (icke-återförening)</summary>
