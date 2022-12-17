@@ -43,16 +43,20 @@ Namespace: so_reunion_swe.X (X = EvX)
 - [ ] Ev21: Debatt om FIN, vad ska SWE satsa på?
 - [ ] Ev22: Oroligheter - riskerar SWE freden?
 
-### Triggade av SO_3a (40-49)
+#### Triggade av SO_3a (40-49)
 - [ ] Ev40: Reserverad för krigsbeslutet
 - [ ] Ev41: Protester mot krigsindustrin
 - [ ] Ev42: Ska SWE satsa på flottan eller armén?
 
-### Triggade av SO_3b (50-59)
+#### Triggade av SO_3b (50-59)
 - [ ] Ev50: Reserverad för diplomatbeslutet
 - [ ] Ev51: Radikalerna uppviglar till en mer aggressiv linje. Oroligheter på gatorna.
 - [ ] Ev52: Vi behöver bättre diplomater. Ätten Brahe, varthän for ni?
 
+### Variabler
+
+Namespace: so_var_swe_<var>
+- [ ] so_var_swe_reunion = Används av SO_1/Ev10 för att kollas av andra som kräver valet att bry sig om FIN
 
 <details><summary>Legacy</summary>
 
