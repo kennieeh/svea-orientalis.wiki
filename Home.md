@@ -21,9 +21,26 @@ Namespace: so_je_swe_<SO_1> (all lowercase)
 #### Svea Orientalis, eller Vägen till Återförening
 
 - [ ] SO_1: It is Gone, but not Forgotten
-* Tanken är en första JE för att aktivera VtÅ. Ger ett event om att stöda fennomaner eller svekomaner, eller avstå.
-- [ ] SO_2: 
-* Vilken roll ska SWE spela i återföreningen?
+* Tanken är en första JE för att få bollen i rullning.
+- [ ] SO_2: Debate
+* Bollen rullar. FIN ska bli SWE. Men hur? SWE har visat sina intentioner, triggar events tills X
+- [ ] SO_3a: Prepare the guns
+* Krig. En speciell sort.
+- [ ] SO_3b: Prepare the diplomats
+* På fredlig väg kan vi övertyga RUS
+
+### Events
+
+Namespace: so_reunion_swe.X (X = EvX)
+
+#### Triggade av SO_1 (1)
+- [ ] Ev1: Välj en väg (blanda sig i FIN eller fokusera på väst) - påverkar vilka JE som ska fås
+
+#### Triggade av SO_2 (10-19)
+- [ ] Ev10: Debatt om FIN, vad ska SWE satsa på?
+- [ ] Ev11: Oroligheter - riskerar SWE freden?
+
+
 
 
 <details><summary>Legacy</summary>
