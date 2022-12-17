@@ -34,7 +34,9 @@ Namespace: so_je_swe_<SO_1> (all lowercase)
 Namespace: so_reunion_swe.X (X = EvX)
 
 #### Triggade av SO_1 (10-19)
-- [ ] Ev10: Välj en väg (blanda sig i FIN eller fokusera på väst) - påverkar vilka JE som ska fås
+- [ ] Ev10: Reserverad för beslutet - Välj en väg (blanda sig i FIN eller fokusera på väst) - påverkar vilka JE som ska fås
+- [ ] Ev11: Debatten om Öst - är det värt besväret?
+- [ ] Ev12: En delegation från FIN på besök
 
 #### Triggade av SO_2 (20-39)
 - [ ] Ev20: Reserverad för beslutet (ska man satsa på fred eller krig)
