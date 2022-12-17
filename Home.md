@@ -36,11 +36,20 @@ Namespace: so_reunion_swe.X (X = EvX)
 #### Triggade av SO_1 (1)
 - [ ] Ev1: Välj en väg (blanda sig i FIN eller fokusera på väst) - påverkar vilka JE som ska fås
 
-#### Triggade av SO_2 (10-19)
-- [ ] Ev10: Debatt om FIN, vad ska SWE satsa på?
-- [ ] Ev11: Oroligheter - riskerar SWE freden?
+#### Triggade av SO_2 (10-29)
+- [ ] Ev10: Reserverad för beslutet (ska man satsa på fred eller krig)
+- [ ] Ev11: Debatt om FIN, vad ska SWE satsa på?
+- [ ] Ev12: Oroligheter - riskerar SWE freden?
 
+### Triggade av SO_3a (30-39)
+- [ ] Ev30: Reserverad för krigsbeslutet
+- [ ] Ev31: Protester mot krigsindustrin
+- [ ] Ev32: Ska SWE satsa på flottan eller armén?
 
+### Triggade av SO_3b (40-49)
+- [ ] Ev40: Reserverad för diplomatbeslutet
+- [ ] Ev41: Radikalerna uppviglar till en mer aggressiv linje. Oroligheter på gatorna.
+- [ ] Ev42: Vi behöver bättre diplomater. Ätten Brahe, varthän for ni?
 
 
 <details><summary>Legacy</summary>
