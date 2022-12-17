@@ -57,6 +57,7 @@ Namespace: so_reunion_swe.X (X = EvX)
 
 Namespace: so_var_swe_<var>
 - [ ] so_var_swe_reunion = Används av SO_1/Ev10 för att kollas av andra som kräver valet att bry sig om FIN
+- [ ] so_var_swe_so_1 = Används av SO_1 för att tracka progress för SO_1 (ungefär "hur länge har debatten pågått")
 
 <details><summary>Legacy</summary>
 
