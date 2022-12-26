@@ -159,6 +159,19 @@ Namespace: so_reunion_fin.X (X = EvX)
 
 ## Finland:
 
+### States:
+Återspeglar Finlands [län på 1800-talet](https://sv.wikipedia.org/wiki/Finlands_l%C3%A4n#/media/Fil:Provinces_of_Finland_1831_-_1918.svg) (Åland skilt)
+
+- [ ] STATE_SOUTHERN_FINLAND = Nylands län
+- [ ] STATE_FINLAND_PROPER = Egentliga Finlands län (Åbo och Björneborgs län)
+- [ ] STATE_TAVAST = Tavastehus län
+- [ ] STATE_MICHELS = S:t Michels län
+- [ ] STATE_KUOPIO = Kuopio län
+- [ ] STATE_OULU = Uleåborgs län (hellre än Lappland)
+- [ ] STATE_WEST_KARELIA = Wiborgs län
+- [ ] STATE_ALAND = Åland
+- [ ] STATE_OSTROBOTHNIA = Vasa län
+
 ### Events:
 - [ ] EvF1: Kalevala
 - [ ] EvF2: Svenskt hjälteepos
