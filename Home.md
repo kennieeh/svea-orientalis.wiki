@@ -153,7 +153,7 @@ Namespace: so_reunion_fin.X (X = EvX)
 - [ ] Ev72: VtF-event 3
 - [ ] Ev73: VtF-event 4
 - [ ] Ev74: VtF-event 5
-- [ ] Ev##: Mordet på <rysk politiker>
+- [ ] Ev##: Mordet på rysk politiker
 
 
 <details><summary>Flavor-stuff (icke-återförening)</summary>
