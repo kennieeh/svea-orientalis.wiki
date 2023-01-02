@@ -86,11 +86,13 @@ Namespace: so_var_swe_<var>
 Namespace: so_je_fin_<VtF_1> (all lowercase)
 
 #### Vägen till frihet - återförening eller självständighet
-- [ ] VtF_1: Resist the Czar
+- [x] Vtf_start: Initiation
+* Används för att trigga variabeln som krävs för Vtf_1
+- [x] VtF_1: Resist the Czar
 * Passivt eller aktivt motstånd? -> välj "stig" i praktiken. På längre sikt kanske en funktion som påverkas av en pågående debatt, snarare än ett vägval i början?
-- [ ] VtF_2a: Passive resistance
+- [x] VtF_2a: Passive resistance
 * Passivt motstånd -> undvik aktiv konflikt, fokusera på "mjuka värden"? 
-- [ ] VtF_2b: Active resistance
+- [x] VtF_2b: Active resistance
 * Aktivt motstånd. Vad?
 - [ ] VtF_3a: Knyt näven i fickan, recitera Kalevala
 * Passivt motstånd, fas 2. Nationalismen gror.
@@ -132,8 +134,8 @@ Namespace: so_reunion_fin.X (X = EvX)
 - [ ] Ev34: Fennoman-event 5
 
 #### Triggade av Vägen till Frihet (40-49)
-- [ ] Ev40: VtF-event 1
-- [ ] Ev41: VtF-event 2
+- [x] Ev40: Valet: Ska Vägen till Frihet vara aktivt eller passivt motstånd? (Triggas när VtF_1 är avklarat.)
+- [ ] Ev41: Rysk tvångsmönstring. Aktivt eller passivt motstånd?
 - [ ] Ev42: VtF-event 3
 - [ ] Ev43: VtF-event 4
 - [ ] Ev44: VtF-event 5
@@ -151,6 +153,7 @@ Namespace: so_reunion_fin.X (X = EvX)
 - [ ] Ev72: VtF-event 3
 - [ ] Ev73: VtF-event 4
 - [ ] Ev74: VtF-event 5
+- [ ] Ev##: Mordet på <rysk politiker>
 
 
 <details><summary>Flavor-stuff (icke-återförening)</summary>
