@@ -145,7 +145,7 @@ Namespace: so_reunion_fin.X (X = EvX)
 - [ ] Ev48: VtF-event 9
 - [ ] Ev49: VtF-event 10
 
-#### Triggade av Vägen till Frihet - passivt motstånd (50-69)
+#### Triggade av Vägen till Frihet 2a - passivt motstånd (50-59)
 - [ ] Ev50: Reserverad för att triggas när Vtf_2a är klart
 - [ ] Ev51: VtF-event 2
 - [ ] Ev52: VtF-event 3
@@ -157,6 +157,7 @@ Namespace: so_reunion_fin.X (X = EvX)
 - [ ] Ev58: VtF-event 9
 - [ ] Ev59: VtF-event 10
 
+#### Triggade av Vägen till Frihet 3a - passivt motstånd (60-69)
 - [ ] Ev60: Reserverad för att triggas när Vtf_3a är klart
 - [ ] Ev61: Motstånd mot förryskningen, nu även i Ryssland?
 - [ ] Ev62: VtF-event 3
@@ -168,7 +169,7 @@ Namespace: so_reunion_fin.X (X = EvX)
 - [ ] Ev68: VtF-event 9
 - [ ] Ev69: _nice_
 
-#### Triggade av Vägen till Frihet - aktivt motstånd (70-89)
+#### Triggade av Vägen till Frihet 2b - aktivt motstånd (70-79)
 - [ ] Ev70: Reserverad för att triggas när Vtf_2b är klart
 - [ ] Ev71: VtF-event 2
 - [ ] Ev72: VtF-event 3
@@ -180,6 +181,7 @@ Namespace: so_reunion_fin.X (X = EvX)
 - [ ] Ev78: VtF-event 9
 - [ ] Ev79: VtF-event 10
 
+#### Triggade av Vägen till Frihet 3b - aktivt motstånd (80-89)
 - [ ] Ev80: Reserverad för att triggas när Vtf_3a är klart
 - [ ] Ev81: Mordet på rysk politiker
 - [ ] Ev82: VtF-event 3
