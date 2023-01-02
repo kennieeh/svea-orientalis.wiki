@@ -139,21 +139,57 @@ Namespace: so_reunion_fin.X (X = EvX)
 - [ ] Ev42: VtF-event 3
 - [ ] Ev43: VtF-event 4
 - [ ] Ev44: VtF-event 5
+- [ ] Ev45: VtF-event 6
+- [ ] Ev46: VtF-event 7
+- [ ] Ev47: VtF-event 8
+- [ ] Ev48: VtF-event 9
+- [ ] Ev49: VtF-event 10
 
 #### Triggade av Vägen till Frihet - passivt motstånd (50-69)
-- [ ] Ev50: VtF-event 1
+- [ ] Ev50: Reserverad för att triggas när Vtf_2a är klart
 - [ ] Ev51: VtF-event 2
 - [ ] Ev52: VtF-event 3
 - [ ] Ev53: VtF-event 4
 - [ ] Ev54: VtF-event 5
+- [ ] Ev55: VtF-event 6
+- [ ] Ev56: VtF-event 7
+- [ ] Ev57: VtF-event 8
+- [ ] Ev58: VtF-event 9
+- [ ] Ev59: VtF-event 10
+
+- [ ] Ev60: Reserverad för att triggas när Vtf_3a är klart
+- [ ] Ev61: Motstånd mot förryskningen, nu även i Ryssland?
+- [ ] Ev62: VtF-event 3
+- [ ] Ev63: VtF-event 4
+- [ ] Ev64: VtF-event 5
+- [ ] Ev65: VtF-event 6
+- [ ] Ev66: VtF-event 7
+- [ ] Ev67: VtF-event 8
+- [ ] Ev68: VtF-event 9
+- [ ] Ev69: _nice_
 
 #### Triggade av Vägen till Frihet - aktivt motstånd (70-89)
-- [ ] Ev70: VtF-event 1
+- [ ] Ev70: Reserverad för att triggas när Vtf_2b är klart
 - [ ] Ev71: VtF-event 2
 - [ ] Ev72: VtF-event 3
 - [ ] Ev73: VtF-event 4
 - [ ] Ev74: VtF-event 5
-- [ ] Ev##: Mordet på rysk politiker
+- [ ] Ev75: VtF-event 6
+- [ ] Ev76: VtF-event 7
+- [ ] Ev77: VtF-event 8
+- [ ] Ev78: VtF-event 9
+- [ ] Ev79: VtF-event 10
+
+- [ ] Ev80: Reserverad för att triggas när Vtf_3a är klart
+- [ ] Ev81: Mordet på rysk politiker
+- [ ] Ev82: VtF-event 3
+- [ ] Ev83: VtF-event 4
+- [ ] Ev84: VtF-event 5
+- [ ] Ev85: VtF-event 6
+- [ ] Ev86: VtF-event 7
+- [ ] Ev87: VtF-event 8
+- [ ] Ev88: VtF-event 9
+- [ ] Ev89: VtF-event 10
 
 
 <details><summary>Flavor-stuff (icke-återförening)</summary>
