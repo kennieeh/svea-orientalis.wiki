@@ -135,9 +135,9 @@ Namespace: so_reunion_fin.X (X = EvX)
 
 #### Triggade av Vägen till Frihet (40-49)
 - [x] Ev40: Valet: Ska Vägen till Frihet vara aktivt eller passivt motstånd? (Triggas när VtF_1 är avklarat.)
-- [ ] Ev41: Rysk tvångsmönstring. Aktivt eller passivt motstånd?
-- [ ] Ev42: Ryssland begränsar självstyret. Hur reagera?
-- [ ] Ev43: Torgmöte
+- [x] Ev41: Rysk tvångsmönstring. Aktivt eller passivt motstånd?
+- [x] Ev42: Ryssland begränsar självstyret. Hur reagera?
+- [x] Ev43: Torgmöte
 - [ ] Ev44: VtF-event 5
 - [ ] Ev45: VtF-event 6
 - [ ] Ev46: VtF-event 7
