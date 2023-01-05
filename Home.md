@@ -193,6 +193,20 @@ Namespace: so_reunion_fin.X (X = EvX)
 - [ ] Ev88: VtF-event 9
 - [ ] Ev89: VtF-event 10
 
+#### Triggade av Vägen till Frihet 4a - passivt slutligt motstånd (90-94)
+- [ ] Ev90: Reserverad för att triggas när Vtf_4a är klart
+- [ ] Ev91: VtF-event 2
+- [ ] Ev92: VtF-event 3
+- [ ] Ev93: VtF-event 4
+- [ ] Ev94: VtF-event 5
+
+#### Triggade av Vägen till Frihet 4b - aktivt slutligt motstånd (95-99)
+- [ ] Ev95: Reserverad för att triggas när Vtf_4b är klart
+- [ ] Ev96: VtF-event 2
+- [ ] Ev97: VtF-event 3
+- [ ] Ev98: VtF-event 4
+- [ ] Ev99: VtF-event 5
+
 
 <details><summary>Flavor-stuff (icke-återförening)</summary>
 
